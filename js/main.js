@@ -247,4 +247,70 @@ document.addEventListener('DOMContentLoaded', () => {
 
         dropZoneCards.forEach(card => observer.observe(card));
     }
+
+    // Modal Logic
+    const modalTriggers = document.querySelectorAll('[data-modal-target]');
+    const closeButtons = document.querySelectorAll('[data-modal-close]');
+    const earlyAccessModal = document.getElementById('early-access-modal');
+    
+    function openModal() {
+        if (!earlyAccessModal) return;
+        earlyAccessModal.classList.add('is-open');
+        earlyAccessModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden'; 
+    }
+
+    function closeModal() {
+        if (!earlyAccessModal) return;
+        earlyAccessModal.classList.remove('is-open');
+        earlyAccessModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = ''; 
+        
+        setTimeout(() => {
+            const formPanel = earlyAccessModal.querySelector('.modal__panel--form');
+            const successPanel = earlyAccessModal.querySelector('.modal__panel--success');
+            if (formPanel && successPanel) {
+                formPanel.style.display = 'block';
+                successPanel.style.display = 'none';
+            }
+        }, 300);
+    }
+
+    modalTriggers.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            openModal();
+        });
+    });
+
+    closeButtons.forEach(btn => {
+        btn.addEventListener('click', closeModal);
+    });
+
+    // Mock form submission 
+    const earlyAccessForm = document.getElementById('early-access-form');
+    if (earlyAccessForm) {
+        earlyAccessForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = earlyAccessForm.querySelector('.modal__submit');
+            
+            const originalText = btn.textContent;
+            btn.textContent = 'Отправка...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                const formPanel = earlyAccessModal.querySelector('.modal__panel--form');
+                const successPanel = earlyAccessModal.querySelector('.modal__panel--success');
+                if (formPanel && successPanel) {
+                    formPanel.style.display = 'none';
+                    successPanel.style.display = 'flex';
+                }
+                
+                // Reset button internally for next time
+                btn.textContent = originalText;
+                btn.disabled = false;
+                earlyAccessForm.reset();
+            }, 800);
+        });
+    }
 });
