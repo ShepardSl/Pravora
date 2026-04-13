@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Платформа для юристов нового поколения. Присоединяйтесь к waitlist и начните получать клиентов.">
+    <title>Платформа для юристов | Waitlist</title>
+    
+    <!-- Подключение шрифтов -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Martian+Mono:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Подключение стилей -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Базовые Open Graph теги для шаринга -->
+    <meta property="og:title" content="Платформа для юристов | Новые клиенты и задачи">
+    <meta property="og:description" content="Присоединяйтесь к закрытому тестированию новой платформы.">
+    <meta property="og:type" content="website">
+
+    <!-- Preload шрифтов (пока используем системные, поэтому не подключаем) -->
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="/" class="logo" aria-label="На главную">
+                Pravora
+            </a>
+            
+            <nav class="nav">
+                <a href="#how-it-works" class="nav__link">Как это работает</a>
+                <a href="#features" class="nav__link">Преимущества</a>
+                <a href="#pricing" class="nav__link">Тарифы</a>
+                <a href="#faq" class="nav__link">Вопросы</a>
+            </nav>
+            
+            <a href="#get" class="btn btn--primary header__btn">ПОЛУЧИТЬ PRAVORA ПЕРВЫМ</a>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Готовые клиентские обращения для <span class="hero__title-italic">юристов и адвокатов</span>
+                    </h1>
+                    <p class="hero__text">
+                        Вместо самостоятельного поиска вы получаете готовые клиентские запросы в личном кабинете и выбираете те, которые подходят именно вам.
+                    </p>
+                    
+                    <div class="hero__action">
+                        <button type="button" class="btn btn--primary btn--large">ПОЛУЧИТЬ PRAVORA ПЕРВЫМ</button>
+                    </div>
+                </div>
+            </div> <!-- End hero container -->
+            
+            <div class="hero__visual" aria-hidden="true">
+                <div class="ui-mockup">
+                    <!-- Row 1 -->
+                    <div class="marquee-left">
+                        <div class="marquee-content">
+                            <!-- Card 1 -->
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=11" alt="АМ" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Алексей Михайлов</span>
+                                        <span class="ui-card__time">Сегодня, 14:30</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--urgent">Срочно</span>
+                                </div>
+                                <h3 class="ui-card__title">Раздел имущества при разводе</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 100%;"></div>
+                                    <div class="skeleton-line" style="width: 85%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">от 150 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=5" alt="ЕК" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Екатерина Ковалева</span>
+                                        <span class="ui-card__time">Вчера, 18:15</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">Арбитраж</span>
+                                </div>
+                                <h3 class="ui-card__title">Взыскание дебиторской задолженности</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 95%;"></div>
+                                    <div class="skeleton-line" style="width: 70%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">2.5 млн ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <!-- Card 3 -->
+                            <div class="ui-card ui-card--drop">
+                                <div class="ui-card__placeholder">
+                                    <div class="pulse-ring"></div>
+                                    <span>Ожидание новой заявки...</span>
+                                </div>
+                                <div class="ui-card__live">
+                                    <div class="ui-card__header">
+                                        <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=12" alt="КВ" loading="lazy"></div>
+                                        <div class="ui-card__meta">
+                                            <span class="ui-card__name">Константин В.</span>
+                                            <span class="ui-card__time">Только что</span>
+                                        </div>
+                                        <span class="ui-badge ui-badge--new">Новая заявка</span>
+                                    </div>
+                                    <h3 class="ui-card__title">Сопровождение сделки M&A</h3>
+                                    <div class="ui-card__skeleton">
+                                        <div class="skeleton-line" style="width: 100%;"></div>
+                                        <div class="skeleton-line" style="width: 80%;"></div>
+                                    </div>
+                                    <div class="ui-card__footer">
+                                        <span class="ui-price">от 500 000 ₽</span>
+                                        <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 4 -->
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=33" alt="НБ" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Наталья Белова</span>
+                                        <span class="ui-card__time">Вчера, 09:45</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--urgent">Срочно</span>
+                                </div>
+                                <h3 class="ui-card__title">Незаконное увольнение</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 90%;"></div>
+                                    <div class="skeleton-line" style="width: 75%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">от 80 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <!-- Card 5 -->
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=60" alt="ИС" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Игорь Скворцов</span>
+                                        <span class="ui-card__time">Вчера, 16:10</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">БФЛ</span>
+                                </div>
+                                <h3 class="ui-card__title">Банкротство физлица</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 85%;"></div>
+                                    <div class="skeleton-line" style="width: 60%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">120 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <!-- Card 6 -->
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=43" alt="ЕС" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Елена Смирнова</span>
+                                        <span class="ui-card__time">Сегодня, 10:20</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">Семья</span>
+                                </div>
+                                <h3 class="ui-card__title">Алименты в твёрдой сумме</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 95%;"></div>
+                                    <div class="skeleton-line" style="width: 80%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">от 60 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Duplicate for infinite scroll -->
+                        <div class="marquee-content" aria-hidden="true">
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=11" alt="АМ" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Алексей Михайлов</span>
+                                        <span class="ui-card__time">Сегодня, 14:30</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--urgent">Срочно</span>
+                                </div>
+                                <h3 class="ui-card__title">Раздел имущества при разводе</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 100%;"></div>
+                                    <div class="skeleton-line" style="width: 85%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">от 150 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=5" alt="ЕК" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Екатерина Ковалева</span>
+                                        <span class="ui-card__time">Вчера, 18:15</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">Арбитраж</span>
+                                </div>
+                                <h3 class="ui-card__title">Взыскание дебиторской задолженности</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 95%;"></div>
+                                    <div class="skeleton-line" style="width: 70%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">2.5 млн ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <div class="ui-card ui-card--drop">
+                                <div class="ui-card__placeholder">
+                                    <div class="pulse-ring"></div>
+                                    <span>Ожидание новой заявки...</span>
+                                </div>
+                                <div class="ui-card__live">
+                                    <div class="ui-card__header">
+                                        <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=12" alt="КВ" loading="lazy"></div>
+                                        <div class="ui-card__meta">
+                                            <span class="ui-card__name">Константин В.</span>
+                                            <span class="ui-card__time">Только что</span>
+                                        </div>
+                                        <span class="ui-badge ui-badge--new">Новая заявка</span>
+                                    </div>
+                                    <h3 class="ui-card__title">Сопровождение сделки M&A</h3>
+                                    <div class="ui-card__skeleton">
+                                        <div class="skeleton-line" style="width: 100%;"></div>
+                                        <div class="skeleton-line" style="width: 80%;"></div>
+                                    </div>
+                                    <div class="ui-card__footer">
+                                        <span class="ui-price">от 500 000 ₽</span>
+                                        <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=33" alt="НБ" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Наталья Белова</span>
+                                        <span class="ui-card__time">Вчера, 09:45</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--urgent">Срочно</span>
+                                </div>
+                                <h3 class="ui-card__title">Незаконное увольнение</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 90%;"></div>
+                                    <div class="skeleton-line" style="width: 75%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">от 80 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=60" alt="ИС" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Игорь Скворцов</span>
+                                        <span class="ui-card__time">Вчера, 16:10</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">БФЛ</span>
+                                </div>
+                                <h3 class="ui-card__title">Банкротство физлица</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 85%;"></div>
+                                    <div class="skeleton-line" style="width: 60%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">120 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=43" alt="ЕС" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Елена Смирнова</span>
+                                        <span class="ui-card__time">Сегодня, 10:20</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">Семья</span>
+                                </div>
+                                <h3 class="ui-card__title">Алименты в твёрдой сумме</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 95%;"></div>
+                                    <div class="skeleton-line" style="width: 80%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">от 60 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 2 -->
+                    <div class="marquee-right ui-mockup__row--fade">
+                        <div class="marquee-content marquee-content--reverse">
+                            <!-- Card 7 -->
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=47" alt="МС" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Мария Смирнова</span>
+                                        <span class="ui-card__time">2 дня назад</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">Наследство</span>
+                                </div>
+                                <h3 class="ui-card__title">Оспаривание завещания</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 90%;"></div>
+                                    <div class="skeleton-line" style="width: 80%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">8 млн ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <!-- Card 8 -->
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=15" alt="ДС" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Дмитрий Соколов</span>
+                                        <span class="ui-card__time">3 дня назад</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">ФАС</span>
+                                </div>
+                                <h3 class="ui-card__title">Защита при проверке</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 100%;"></div>
+                                    <div class="skeleton-line" style="width: 45%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">Договорная</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <!-- Card 9 -->
+                            <div class="ui-card ui-card--drop">
+                                <div class="ui-card__placeholder">
+                                    <div class="pulse-ring"></div>
+                                    <span>Ожидание новой заявки...</span>
+                                </div>
+                                <div class="ui-card__live">
+                                    <div class="ui-card__header">
+                                        <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=21" alt="АС" loading="lazy"></div>
+                                        <div class="ui-card__meta">
+                                            <span class="ui-card__name">Александра С.</span>
+                                            <span class="ui-card__time">Только что</span>
+                                        </div>
+                                        <span class="ui-badge ui-badge--new ui-badge--urgent">Срочно</span>
+                                    </div>
+                                    <h3 class="ui-card__title">Блокировка счета по 115-ФЗ</h3>
+                                    <div class="ui-card__skeleton">
+                                        <div class="skeleton-line" style="width: 95%;"></div>
+                                        <div class="skeleton-line" style="width: 60%;"></div>
+                                    </div>
+                                    <div class="ui-card__footer">
+                                        <span class="ui-price">200 000 ₽</span>
+                                        <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 10 -->
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=68" alt="АК" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Анна Козлова</span>
+                                        <span class="ui-card__time">4 дня назад</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">Жильё</span>
+                                </div>
+                                <h3 class="ui-card__title">Выселение из квартиры</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 100%;"></div>
+                                    <div class="skeleton-line" style="width: 65%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">120 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <!-- Card 11 -->
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=53" alt="ВС" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Виктор Стеклов</span>
+                                        <span class="ui-card__time">4 дня назад</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">Арбитраж</span>
+                                </div>
+                                <h3 class="ui-card__title">Корпоративный спор (раздел ООО)</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 90%;"></div>
+                                    <div class="skeleton-line" style="width: 70%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">от 300 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <!-- Card 12 -->
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=41" alt="ОЗ" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Ольга Зимина</span>
+                                        <span class="ui-card__time">5 дней назад</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">ЗПП</span>
+                                </div>
+                                <h3 class="ui-card__title">Брак при строительстве дома</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 95%;"></div>
+                                    <div class="skeleton-line" style="width: 60%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">2.1 млн ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Duplicate for infinite scroll -->
+                        <div class="marquee-content marquee-content--reverse" aria-hidden="true">
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=47" alt="МС" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Мария Смирнова</span>
+                                        <span class="ui-card__time">2 дня назад</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">Наследство</span>
+                                </div>
+                                <h3 class="ui-card__title">Оспаривание завещания</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 90%;"></div>
+                                    <div class="skeleton-line" style="width: 80%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">8 млн ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=15" alt="ДС" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Дмитрий Соколов</span>
+                                        <span class="ui-card__time">3 дня назад</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">ФАС</span>
+                                </div>
+                                <h3 class="ui-card__title">Защита при проверке</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 100%;"></div>
+                                    <div class="skeleton-line" style="width: 45%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">Договорная</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <div class="ui-card ui-card--drop">
+                                <div class="ui-card__placeholder">
+                                    <div class="pulse-ring"></div>
+                                    <span>Ожидание новой заявки...</span>
+                                </div>
+                                <div class="ui-card__live">
+                                    <div class="ui-card__header">
+                                        <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=21" alt="АС" loading="lazy"></div>
+                                        <div class="ui-card__meta">
+                                            <span class="ui-card__name">Александра С.</span>
+                                            <span class="ui-card__time">Только что</span>
+                                        </div>
+                                        <span class="ui-badge ui-badge--new ui-badge--urgent">Срочно</span>
+                                    </div>
+                                    <h3 class="ui-card__title">Блокировка счета по 115-ФЗ</h3>
+                                    <div class="ui-card__skeleton">
+                                        <div class="skeleton-line" style="width: 95%;"></div>
+                                        <div class="skeleton-line" style="width: 60%;"></div>
+                                    </div>
+                                    <div class="ui-card__footer">
+                                        <span class="ui-price">200 000 ₽</span>
+                                        <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=68" alt="АК" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Анна Козлова</span>
+                                        <span class="ui-card__time">4 дня назад</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">Жильё</span>
+                                </div>
+                                <h3 class="ui-card__title">Выселение из квартиры</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 100%;"></div>
+                                    <div class="skeleton-line" style="width: 65%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">120 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=53" alt="ВС" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Виктор Стеклов</span>
+                                        <span class="ui-card__time">4 дня назад</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">Арбитраж</span>
+                                </div>
+                                <h3 class="ui-card__title">Корпоративный спор (раздел ООО)</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 90%;"></div>
+                                    <div class="skeleton-line" style="width: 70%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">от 300 000 ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                            <div class="ui-card">
+                                <div class="ui-card__header">
+                                    <div class="ui-card__avatar"><img src="https://i.pravatar.cc/100?img=41" alt="ОЗ" loading="lazy"></div>
+                                    <div class="ui-card__meta">
+                                        <span class="ui-card__name">Ольга Зимина</span>
+                                        <span class="ui-card__time">5 дней назад</span>
+                                    </div>
+                                    <span class="ui-badge ui-badge--category">ЗПП</span>
+                                </div>
+                                <h3 class="ui-card__title">Брак при строительстве дома</h3>
+                                <div class="ui-card__skeleton">
+                                    <div class="skeleton-line" style="width: 95%;"></div>
+                                    <div class="skeleton-line" style="width: 60%;"></div>
+                                </div>
+                                <div class="ui-card__footer">
+                                    <span class="ui-price">2.1 млн ₽</span>
+                                    <div class="btn btn--outline btn--sm" style="pointer-events: none;">Детали</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        <section class="section section--beige stats-section" id="how-it-works">
+            <div class="stats-sticky">
+                <div class="stats-content">
+                    <p class="stats-subtitle">Растущая платформа</p>
+                    <div class="stats-numbers">
+                        <div class="stats-number-row">
+                            <strong>20+</strong> новых клиентов
+                        </div>
+                        <div class="stats-number-row">
+                            <strong>98%</strong> успешных сделок
+                        </div>
+                        <div class="stats-number-row">
+                            <strong>1 500</strong> активных юристов
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stats-floaters" aria-hidden="true">
+                    <!-- Заглушки-квадратики плавающие вокруг -->
+                    <div class="floater floater-1"></div>
+                    <div class="floater floater-2"></div>
+                    <div class="floater floater-3"></div>
+                    <div class="floater floater-4"></div>
+                    <div class="floater floater-5"></div>
+                    <div class="floater floater-6"></div>
+                    <div class="floater floater-7"></div>
+                    <div class="floater floater-8"></div>
+                    <div class="floater floater-9"></div>
+                    <div class="floater floater-10"></div>
+                    <div class="floater floater-11"></div>
+                    <div class="floater floater-12"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section features-grid" id="features">
+            <div class="container">
+                <div class="features-grid__header">
+                    <h2 class="features-grid__title"><em>Масштабируйте</em> свою практику</h2>
+                    <p class="features-grid__subtitle">
+                        Все аспекты работы с клиентами в одном удобном интерфейсе.
+                    </p>
+                </div>
+                
+                <div class="features-grid__cards">
+                    <div class="feature-card">
+                        <h3 class="feature-card__title"><em>Контроль</em> всех обращений</h3>
+                        <p class="feature-card__text">
+                            Единое окно для отслеживания новых клиентов, статуса дел и истории коммуникаций.
+                        </p>
+                        <div class="feature-card__visual">
+                            <div class="placeholder-card"></div>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-card__title"><em>Автоматизация</em> рутины</h3>
+                        <p class="feature-card__text">
+                            ИИ-ассистент берет на себя первичный сбор фактов и подготовку базовых документов.
+                        </p>
+                        <div class="feature-card__visual">
+                            <div class="placeholder-card"></div>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-card__title"><em>Глубокая</em> аналитика</h3>
+                        <p class="feature-card__text">
+                            Прогнозирование исхода дел на основе судебной практики и скоринг потенциальных доверителей.
+                        </p>
+                        <div class="feature-card__visual">
+                            <div class="placeholder-card"></div>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-card__title"><em>Защита</em> данных</h3>
+                        <p class="feature-card__text">
+                            Высший стандарт шифрования и полное соответствие требованиям адвокатской тайны.
+                        </p>
+                        <div class="feature-card__visual">
+                            <div class="placeholder-card"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--beige reviews-section" id="reviews">
+            <div class="container">
+                <div class="reviews-header">
+                    <h2 class="reviews-title">«Интеграция просто <em>фантастика</em>»</h2>
+                    <p class="reviews-subtitle">Реальный отзыв клиента — Иван</p>
+                </div>
+            </div>
+            
+            <div class="reviews-marquee">
+                <div class="reviews-marquee__track">
+                    <!-- SET 1 -->
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <div class="review-card__avatar">ЕП</div>
+                            <div class="review-card__meta">
+                                <strong>Елена Попова</strong>
+                                <span>Адвокат по семейным делам</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">
+                            "Больше не нужно тратить бюджет на контекстную рекламу. Pravora дает мне теплых клиентов, которым нужна помощь прямо сейчас."
+                        </p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <div class="review-card__avatar">МВ</div>
+                            <div class="review-card__meta">
+                                <strong>Михаил Власов</strong>
+                                <span>Юрисконсульт</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">
+                            "Поначалу сомневался, но интерфейс оказался невероятно интуитивным. Очень быстро привык к функционалу выставления счетов."
+                        </p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <div class="review-card__avatar">ИР</div>
+                            <div class="review-card__meta">
+                                <strong>Иван Роговцев</strong>
+                                <span>Управляющий Партнёр</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">
+                            "Вместо таблиц в Excel у нас теперь единая система. Pravora делает сложный менеджмент невероятно простым."
+                        </p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <div class="review-card__avatar">АД</div>
+                            <div class="review-card__meta">
+                                <strong>Анна Дмитренко</strong>
+                                <span>Частная практика</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">
+                            "Удивительно, насколько быстрее стали закрываться сделки. ИИ-аналитика сходу определяет самые перспективные дела."
+                        </p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <div class="review-card__avatar" style="background:#CBD5E1">ДМ</div>
+                            <div class="review-card__meta">
+                                <strong>Дмитрий Миронов</strong>
+                                <span>Юрист по банкротству</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">
+                            "Это лучшее, что случалось с LegalTech за последние годы. Работа с базой документов ускорилась в три раза."
+                        </p>
+                    </div>
+
+                    <!-- SET 2 (Clone for infinite effect) -->
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <div class="review-card__avatar">ЕП</div>
+                            <div class="review-card__meta">
+                                <strong>Елена Попова</strong>
+                                <span>Адвокат по семейным делам</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">
+                            "Больше не нужно тратить бюджет на контекстную рекламу. Pravora дает мне теплых клиентов, которым нужна помощь прямо сейчас."
+                        </p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <div class="review-card__avatar">МВ</div>
+                            <div class="review-card__meta">
+                                <strong>Михаил Власов</strong>
+                                <span>Юрисконсульт</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">
+                            "Поначалу сомневался, но интерфейс оказался невероятно интуитивным. Очень быстро привык к функционалу выставления счетов."
+                        </p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <div class="review-card__avatar">ИР</div>
+                            <div class="review-card__meta">
+                                <strong>Иван Роговцев</strong>
+                                <span>Управляющий Партнёр</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">
+                            "Вместо таблиц в Excel у нас теперь единая система. Pravora делает сложный менеджмент невероятно простым."
+                        </p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <div class="review-card__avatar">АД</div>
+                            <div class="review-card__meta">
+                                <strong>Анна Дмитренко</strong>
+                                <span>Частная практика</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">
+                            "Удивительно, насколько быстрее стали закрываться сделки. ИИ-аналитика сходу определяет самые перспективные дела."
+                        </p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <div class="review-card__avatar" style="background:#CBD5E1">ДМ</div>
+                            <div class="review-card__meta">
+                                <strong>Дмитрий Миронов</strong>
+                                <span>Юрист по банкротству</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">
+                            "Это лучшее, что случалось с LegalTech за последние годы. Работа с базой документов ускорилась в три раза."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section comparison-section" id="comparison">
+            <div class="container">
+                <div class="comparison-header">
+                    <h2 class="comparison-title">Одна профессия. <br><em>Разный</em> результат.</h2>
+                </div>
+                
+                <div class="comparison-grid">
+                    <!-- Left: Without -->
+                    <div class="comparison-col comparison-col--light">
+                        <div class="comparison-col__header">
+                            <span class="comparison-col__icon">✕</span>
+                            <span class="comparison-col__title">БЕЗ ПРАВОРЫ</span>
+                        </div>
+                        <ul class="comparison-list">
+                            <li>Поиск клиентов через холодные звонки</li>
+                            <li>Часы рутинной работы над договорами</li>
+                            <li>Интуитивный выбор дел без аналитики</li>
+                            <li>Разрозненное хранение мессенджерах</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Right: With -->
+                    <div class="comparison-col comparison-col--dark">
+                        <div class="comparison-col__header">
+                            <span class="comparison-col__icon">✓</span>
+                            <span class="comparison-col__title">С ПРАВОРОЙ</span>
+                        </div>
+                        <ul class="comparison-list">
+                            <li>Готовые запросы от теплых клиентов</li>
+                            <li>Мгновенная подготовка черновиков ИИ</li>
+                            <li>Оценка выигрышности на базе практики</li>
+                            <li>Единое пространство для ведения дел</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section steps-section" id="how-it-works-steps">
+            <div class="steps-sticky">
+                <div class="container steps-container">
+                    
+                    <!-- Left: Scrollable content -->
+                    <div class="steps-left">
+                        <div class="steps-heading-wrapper">
+                            <h2 class="steps-title">Превращаем хаос <br>в <em>систему</em></h2>
+                            <p class="steps-quote">"Самый интуитивный формат работы с делами" ↗</p>
+                            <div class="steps-fade"></div>
+                        </div>
+                        
+                        <div class="steps-list">
+                            <div class="step-item is-active" data-step="0">
+                                <div class="step-icon">✨</div>
+                                <h3>Аналитика с ИИ <span class="badge">New</span></h3>
+                                <p>Загрузите материалы дела, и наш алгоритм мгновенно выделит ключевые риски и сформирует правовую позицию.</p>
+                            </div>
+                            <div class="step-item" data-step="1">
+                                <div class="step-icon">🗂️</div>
+                                <h3>Структурирование логики</h3>
+                                <p>Создавайте гибкие шаблоны документов и связывайте их с карточками клиентов для быстрого автозаполнения.</p>
+                            </div>
+                            <div class="step-item" data-step="2">
+                                <div class="step-icon">⚖️</div>
+                                <h3>Проверка практикой</h3>
+                                <p>Оценивайте перспективы любого дела на основе анализа миллионов вынесенных решений и судебной практики.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Sticky visual -->
+                    <div class="steps-right">
+                        <div class="step-visuals-wrapper">
+                            <div class="step-visual step-visual--active" data-visual="0">
+                                <div class="step-visual__mockup" style="background:var(--color-bg-surface); width:100%; height:100%; border: 1px solid var(--color-border); padding:2rem; display:flex; flex-direction:column; gap:10px;">
+                                    <div style="width:50%; height:20px; background:#f0f0f0;"></div>
+                                    <div style="width:80%; height:10px; background:#f0f0f0;"></div>
+                                    <div style="width:100%; height:40px; background:var(--color-bg-base); margin-top:20px;"></div>
+                                </div>
+                            </div>
+                            <div class="step-visual" data-visual="1">
+                                <div class="step-visual__mockup" style="background:var(--color-bg-surface); width:100%; height:100%; border: 1px solid var(--color-border); padding:2rem; display:flex; gap:10px;">
+                                    <div style="width:30%; height:100%; background:var(--color-bg-base);"></div>
+                                    <div style="width:70%; height:100%; background:#f0f0f0;"></div>
+                                </div>
+                            </div>
+                            <div class="step-visual" data-visual="2">
+                                <div class="step-visual__mockup" style="background:var(--color-bg-surface); width:100%; height:100%; border: 1px solid var(--color-border); padding:2rem; display:flex; flex-direction:column; justify-content:center; align-items:center;">
+                                    <div style="width:120px; height:120px; border-radius:50%; border: 15px solid var(--color-primary); border-top-color: var(--color-bg-base);"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section + CTA -->
+        <section class="section section--faq" id="faq">
+            <div class="container">
+                <div class="faq-header">
+                    <h2 class="faq-title">Остались вопросы?</h2>
+                </div>
+                
+                <div class="faq-list">
+                    <details class="faq-item" open>
+                        <summary class="faq-question">Как быстро я начну получать запросы?</summary>
+                        <div class="faq-answer">
+                            <p>Большинство наших партнеров получают первые релевантные обращения уже в течение 24 часов после подключения к платформе и настройки профиля.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-question">Как работает ИИ-аналитика дел?</summary>
+                        <div class="faq-answer">
+                            <p>Мы используем собственные ML-алгоритмы, обученные на базе 15+ миллионов судебных решений РФ. ИИ сопоставляет фактуру вашего потенциального дела с прецедентами и выдает % вероятности успеха.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-question">Могу ли я интегрировать свою CRM?</summary>
+                        <div class="faq-answer">
+                            <p>Да. Pravora поддерживает интеграцию по API с большинством популярных систем: Bitrix24, amoCRM, 1C и другими. Вы можете выгружать данные в один клик.</p>
+                        </div>
+                    </details>
+                </div>
+                
+                <!-- CTA Block -->
+                <div class="cta-block">
+                    <h2 class="cta-block__title">Готовы масштабировать практику?</h2>
+                    <p class="cta-block__text">Присоединяйтесь к экосистеме Pravora и получайте целевые запросы от доверителей без затрат на рекламу.</p>
+                    <button class="btn btn--white">ПОЛУЧИТЬ ПРАВОРУ</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-dark">
+        <div class="container footer-dark__top">
+            <!-- Logo -->
+            <div class="footer-dark__logo">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="28" height="28" fill="white" fill-opacity="0.1" rx="2"/>
+                    <path d="M8 8H14C17.3 8 20 10.7 20 14C20 17.3 17.3 20 14 20H8V8Z" fill="white"/>
+                    <rect x="8" y="14" width="12" height="2" fill="rgba(255,255,255,0.3)"/>
+                </svg>
+            </div>
+
+            <!-- Nav Columns -->
+            <nav class="footer-dark__nav">
+                <div class="footer-dark__col">
+                    <span class="footer-dark__col-title">Продукт</span>
+                    <ul>
+                        <li><a href="#">Личный кабинет</a></li>
+                        <li><a href="#">Как это работает</a></li>
+                        <li><a href="#">Для юристов</a></li>
+                        <li><a href="#">Для адвокатов</a></li>
+                    </ul>
+                </div>
+                <div class="footer-dark__col">
+                    <span class="footer-dark__col-title">Компания</span>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Манифест</a></li>
+                        <li><a href="#">Карьера</a></li>
+                        <li><a href="#">Пресса</a></li>
+                    </ul>
+                </div>
+                <div class="footer-dark__col">
+                    <span class="footer-dark__col-title">Поддержка</span>
+                    <ul>
+                        <li><a href="#">Политика конфиденциальности</a></li>
+                        <li><a href="#">Условия использования</a></li>
+                        <li><a href="#">Помощь</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Big brand name -->
+        <div class="footer-dark__brand">
+            <span>PRAVORA</span>
+        </div>
+    </footer>
+
+    <!-- Подключение скриптов -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>
